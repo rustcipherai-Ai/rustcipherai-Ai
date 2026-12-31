@@ -1,71 +1,98 @@
 <div align="center">
 
-<img src="RUSTCIPHER_LinkedIn_Cover.png" alt="RUSTCIPHER — Aral Kays, Computer Scientist and CEO" width="100%">
+<img src="Aral-Kays-Website-Lighthouse-Logo.svg" alt="Aral Kays lighthouse emblem" width="86">
 
-# RUSTCIPHER
+# Aral Kays
 
-**Engineering Intelligence. Securing Tomorrow.**
+**Computer Scientist · CEO, RUSTCIPHER**
 
-Artificial Intelligence · Cybersecurity · Rust Engineering · Autonomous Systems
+AI · Computer Vision · Cybersecurity · Rust · Robotics & Automation
 
 📍 Astana, Kazakhstan
 
-[Website](https://aral-kays.primeagle64.chatgpt.site) · [LinkedIn — Aral Kays](https://www.linkedin.com/in/aral-kays-88a704459/) · [Repositories](https://github.com/rustcipherai-Ai?tab=repositories)
+[Personal website](https://aral-kays.primeagle64.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/aral-kays-88a704459/) · [Instagram](https://www.instagram.com/rustcipher_1337/) · [GitHub repositories](https://github.com/rustcipherai-Ai?tab=repositories)
+
+<img src="Aral-Kays-Website-Lighthouse.webp" width="100%" alt="Lighthouse against the night sky — from Aral Kays's website">
 
 </div>
 
----
+## About
 
-## Research & engineering
+<img align="right" src="Aral-Kays-Website-Portrait.webp" width="196" alt="Aral Kays — signed portrait from the personal website">
 
-RUSTCIPHER focuses on the intersection of computer science, intelligent automation and secure software engineering. Our approach connects research, architecture and practical implementation with a strong emphasis on reliability, privacy and responsible deployment.
+I am **Aral Kays**, a computer scientist based in Astana, Kazakhstan. After graduating from Middle East Technical University (METU / ODTÜ), I completed a master's degree in computer science abroad.
 
-| Discipline | Engineering focus |
+I design software and automation solutions around the actual workflows of organisations, from computer vision and industrial safety to software architecture and robotics. As CEO of RUSTCIPHER, I focus on bringing research, engineering and practical implementation together.
+
+> I start with the question: “What decision will the shift supervisor make when they receive this alert?”
+
+[About me](https://aral-kays.primeagle64.chatgpt.site/#about) · [Discuss your project](https://aral-kays.primeagle64.chatgpt.site)
+
+<br clear="all">
+
+## Research & expertise
+
+| Domain | Engineering focus |
 | :--- | :--- |
-| **Artificial Intelligence** | Applied AI, computer vision, intelligent decision support and multilingual systems |
-| **Rust & Systems Engineering** | Memory-safe software, high-performance services and resilient architectures |
-| **Cybersecurity** | Defensive security engineering, secure-by-design systems, monitoring and incident readiness |
-| **Industrial Automation** | Intelligent monitoring, robotics, process automation and connected systems |
-| **Autonomous & Embedded Systems** | Edge intelligence, robust control architectures and integrated hardware/software |
-| **Cloud & Enterprise Software** | Scalable platforms, system integration, technical strategy and consulting |
+| **AI & language models** | Source-grounded knowledge assistants, multilingual search and human-approved workflows |
+| **Camera software & computer vision** | Event detection, configurable alert rules, site-specific camera planning and field validation |
+| **Robotics & autonomous systems** | Embedded control, industrial robotics, simulation and autonomous system architecture |
+| **Rust, C/C++ & embedded systems** | Memory-safe applications, local processing, real-time data flows and hardware integration |
+| **Defensive cybersecurity** | Identity management, monitoring, backup planning and incident readiness |
+| **Post-quantum security** | Cryptography inventories, compatibility testing and standards-based migration planning |
+| **Smart buildings & IoT** | Connected sensors, industrial controllers, edge gateways and intelligent infrastructure |
+| **Data science & databases** | SQL, data modelling, dashboards, forecasting and decision support |
+| **Cloud & network architecture** | Containers, distributed services, deployment, capacity and recovery planning |
+| **Web, mobile & desktop** | Accessible interfaces, product engineering and release management |
+| **Enterprise automation & SaaS** | Scheduling, staff, inventory, accounting, APIs and role-based access |
+| **Algorithms & software quality** | Optimisation, prototyping, code review, automated testing and performance measurement |
+| **Public-sector & institutional software** | Traceable workflows, maintenance records, training simulation and logistics planning |
+
+## Project examples
+
+**Industrial safety & intelligent camera systems.** Planning for a 32-camera configuration across two facilities in Astana, with eight indoor and eight outdoor cameras at each facility. The planned deliverables include camera placement, event and notification rules, and day/night field tests.
+
+**Interactive warehouse demo.** A scenario simulator for person counts and restricted-area alerts. The website demonstration uses example scenes and is **not connected to a live camera feed**.
+
+[Open the website demo](https://aral-kays.primeagle64.chatgpt.site/#demo)
 
 ## Engineering principles
 
-- **Security by design** — identify risk early and minimize attack surfaces.
-- **Reliability** — favor observable, testable and maintainable systems.
-- **Responsible AI** — prioritize human oversight, privacy and measurable performance.
-- **Research to reality** — build prototypes, evaluate results and document limitations.
+- Start with the real operational decision and the user who makes it.
+- Build for security, privacy, reliability and human oversight.
+- Evaluate alternatives through simulation, tests and measurable results.
+- Document architecture, project scope, deployment requirements and limitations.
 
-## Leadership
-
-<img src="RUSTCIPHER_Leadership_Team.png" alt="RUSTCIPHER leadership: Aral Kays, İbrahim Karaosman and Elif Yeğen" width="100%">
-
-**Aral Kays** — Computer Scientist & CEO
-
-The leadership team brings together technical strategy, software architecture, research and development, and corporate communications.
-
-## GitHub portfolio
-
-This profile is the entry point for RUSTCIPHER's technical portfolio. Repositories will be organized by research area and documented with clear setup instructions, architecture, project status and licensing information where applicable.
-
-[Explore repositories →](https://github.com/rustcipherai-Ai?tab=repositories)
-
-## International collaboration
-
-**Türkçe** — RUSTCIPHER; yapay zekâ, siber güvenlik, Rust tabanlı sistem mühendisliği ve endüstriyel otomasyon alanlarında araştırma ve mühendisliğe odaklanır.
-
-**Русский** — RUSTCIPHER — исследования и разработка в области искусственного интеллекта, кибербезопасности, системного программирования на Rust и промышленной автоматизации.
-
-**Қазақша** — RUSTCIPHER жасанды интеллект, киберқауіпсіздік, Rust жүйелік бағдарламалау және өнеркәсіптік автоматтандыру салаларындағы зерттеу мен инженерияға бағытталған.
-
----
+## RUSTCIPHER
 
 <div align="center">
 
-<img src="RUSTCIPHER_Instagram_1080.png" alt="RUSTCIPHER 1337 logo" width="160">
+<img src="RUSTCIPHER_Leadership_Team.png" alt="RUSTCIPHER leadership team" width="100%">
 
-**RUSTCIPHER · Astana, Kazakhstan**
+</div>
 
-[Professional website](https://aral-kays.primeagle64.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/aral-kays-88a704459/)
+The RUSTCIPHER team brings together software architecture, technical strategy, research and development, and corporate communications. The GitHub portfolio is being organised around these areas; the profile does not present prototypes as released products.
+
+## International profile
+
+**Türkçe:** ODTÜ mezunu, yurt dışında bilgisayar bilimi yüksek lisansı yapmış bilgisayar bilimcisi. Astana'da yapay zekâ, görüntü analizi, siber güvenlik, Rust ve robotik otomasyon üzerine çalışıyorum.
+
+**Русский:** Специалист в области компьютерных наук, выпускник METU (ODTÜ), получивший степень магистра за рубежом. В Астане занимаюсь искусственным интеллектом, компьютерным зрением, кибербезопасностью, Rust и роботизированной автоматизацией.
+
+**Қазақша:** METU (ODTÜ) университетінің түлегімін, шетелде компьютерлік ғылымдар бойынша магистр дәрежесін алдым. Астанада жасанды интеллект, компьютерлік көру, киберқауіпсіздік, Rust және роботтандырылған автоматтандыру бағыттарында жұмыс істеймін.
+
+## Contact & consulting
+
+For project discussions, technical consulting and meetings in Astana or online, visit the [personal website](https://aral-kays.primeagle64.chatgpt.site).
+
+<div align="center">
+
+<img src="Aral-Kays-Website-Astana.webp" alt="Astana skyline illustration from the personal website" width="100%">
+
+<img src="Aral-Kays-Website-Lighthouse-Logo.svg" alt="Aral Kays lighthouse emblem" width="58">
+
+**Aral Kays · RUSTCIPHER · Astana, Kazakhstan**
+
+[Personal website](https://aral-kays.primeagle64.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/aral-kays-88a704459/) · [Instagram](https://www.instagram.com/rustcipher_1337/)
 
 </div>
