@@ -10,7 +10,9 @@ AI · Computer Vision · Cybersecurity · Rust · Robotics & Automation
 
 📍 Astana, Kazakhstan
 
-[Personal website](https://aral-kays.primeagle64.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/aral-kays-88a704459/) · [Instagram](https://www.instagram.com/rustcipher_1337/) · [GitHub repositories](https://github.com/rustcipherai-Ai?tab=repositories)
+[**LinkedIn · Aral Kays**](https://www.linkedin.com/in/aral-kays-88a704459/)　|　[**Instagram · @rustcipher_1337**](https://www.instagram.com/rustcipher_1337/)
+
+[Personal website](https://aral-kays.primeagle64.chatgpt.site) · [GitHub repositories](https://github.com/rustcipherai-Ai?tab=repositories)
 
 <img src="Aral-Kays-Website-Lighthouse.webp" width="100%" alt="Lighthouse against the night sky — from Aral Kays's website">
 
