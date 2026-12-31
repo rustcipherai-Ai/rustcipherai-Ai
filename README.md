@@ -98,3 +98,12 @@ For project discussions, technical consulting and meetings in Astana or online, 
 [Personal website](https://aral-kays.primeagle64.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/aral-kays-88a704459/) · [Instagram](https://www.instagram.com/rustcipher_1337/)
 
 </div>
+
+
+## Computer vision demonstration | Русский
+
+**Контейнерный терминал: обнаружение, идентификация и учёт перемещений.**
+
+[▶ Смотреть видео (26 секунд, MP4)](RUSTCIPHER_Container_Tracking_RU.mp4)
+
+Демонстрационная анимация концепции RUSTCIPHER, не запись действующей системы. Вдохновение: [Aeyron (@aeyron_ig)](https://www.instagram.com/reel/DhnEgxuhSJ0/).
